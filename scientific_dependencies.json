@@ -1,0 +1,102 @@
+{
+  "schema": "scientific_dependencies_v1",
+  "verified_on": "2026-09-12",
+  "scope": "External scientific runtimes; executables, Python packages and AIMNet2 pretrained weights are not distributed in this repository.",
+  "version_evidence": "Read-only inspection of the current environment; not a contemporaneous record of every historical calculation. Executable hashes identify inspected Linux builds.",
+  "dependencies": {
+    "xtb": {
+      "version": "6.7.1",
+      "upstream_url": "https://github.com/grimme-lab/xtb/tree/v6.7.1",
+      "license": "LGPL-3.0-or-later",
+      "license_url": "https://github.com/grimme-lab/xtb/blob/v6.7.1/COPYING.LESSER",
+      "conda_package": {
+        "name": "xtb",
+        "version": "6.7.1",
+        "build": "h8876d29_4",
+        "license": "LGPL-3.0-or-later",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/xtb-6.7.1-h8876d29_4.conda",
+        "sha256": "eb2df1d76371509f0fd03d92081d63c67538700f850dd1cd50c919ffe586ea96"
+      },
+      "executable": {
+        "bytes": 6390064,
+        "sha256": "481a1e7d8151fc08e0341b8e06ab60ac09cf1c2628738eeb83346271274bf8f4"
+      },
+      "role": "GFN2-xTB/ALPB(DMF) conformer screening, optimization, single points, charges and bond orders",
+      "distributed": false,
+      "citation_dois": [
+        "10.1002/wcms.1493",
+        "10.1021/acs.jctc.8b01176",
+        "10.1021/acs.jctc.1c00471"
+      ]
+    },
+    "xtb_python": {
+      "version": "22.1",
+      "python_distribution": "xtb",
+      "import_name": "xtb",
+      "upstream_url": "https://github.com/grimme-lab/xtb-python",
+      "license": "LGPL-3.0-or-later",
+      "license_url": "https://github.com/grimme-lab/xtb-python/blob/main/COPYING.LESSER",
+      "conda_package": {
+        "name": "xtb-python",
+        "version": "22.1",
+        "build": "py312h66e93f0_2",
+        "license": "LGPL-3.0-or-later",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/xtb-python-22.1-py312h66e93f0_2.conda",
+        "sha256": "39bc56c9ea7a1b15733e1e320ba97d53d20d5ab66d809d563850f3438086a793"
+      },
+      "role": "Optional environment package. The workflow invokes the xTB executable directly.",
+      "distributed": false
+    },
+    "multiwfn": {
+      "version": "2026.6.2",
+      "version_evidence": "Executable embedded banner: Version 2026.6.2 (release date is the same as version name)",
+      "upstream_url": "http://sobereva.com/multiwfn/",
+      "license": "Author-defined Multiwfn terms",
+      "license_url": "http://sobereva.com/multiwfn/download.html",
+      "current_download_version": "2026.9.1",
+      "license_summary": "Current official terms permit free academic and commercial use, code redistribution, and distribution as a free component of commercial code; selling modified versions requires prior consent from Tian Lu. Two original papers must be cited in the paper or code body.",
+      "license_evidence_scope": "Current official terms checked on 2026-09-12; no corresponding 2026.6.2 license file found alongside the inspected executable. Historical package terms not independently verified.",
+      "executable": {
+        "bytes": 42202850,
+        "sha256": "938cf33d83d9cbb258c3a1fdc626d32e9e6eeed201e5d915d0ea5b26dfd00019"
+      },
+      "role": "Wavefunction analyses for ESP, ALIE, ADCH, orbital-weighted Fukui and atom volume/polarizability",
+      "distributed": false,
+      "citation_dois": [
+        "10.1002/jcc.22885",
+        "10.1063/5.0216272"
+      ]
+    },
+    "aimnet2": {
+      "calculator_distribution": "aimnet2calc",
+      "calculator_version": "0.0.1",
+      "calculator_commit": "dee75c42d30a14989acc212233c9b7c76fb0e764",
+      "calculator_commit_evidence": "Installed direct_url.json VCS metadata",
+      "calculator_upstream_url": "https://github.com/isayevlab/AIMNet2",
+      "calculator_license": "MIT",
+      "calculator_license_url": "https://github.com/isayevlab/AIMNet2/blob/dee75c42d30a14989acc212233c9b7c76fb0e764/LICENSE",
+      "ase_version": "3.28.0",
+      "runtime_entry": "aimnet2calc.aimnet2ase.AIMNet2ASE",
+      "model_alias": "aimnet2",
+      "model_file": "aimnet2/aimnet2_wb97m_0.jpt",
+      "model_upstream_url": "https://github.com/zubatyuk/aimnet-model-zoo",
+      "model_upstream_revision": "aeb1d48c04945376b0a55ccf06546ff98f4f6ac5",
+      "model_download_url": "https://raw.githubusercontent.com/zubatyuk/aimnet-model-zoo/aeb1d48c04945376b0a55ccf06546ff98f4f6ac5/aimnet2/aimnet2_wb97m_0.jpt",
+      "model_bytes": 11599829,
+      "model_sha256": "e62f73566f28e84f2c75c38d93b1dbecf3a868eeab8df05150bdcd0d650432dc",
+      "model_git_blob_sha1": "eef0bb8aced44bcd4e78da01db6f4103b8e3f4cc",
+      "model_source_verification": "Inspected file Git blob SHA-1 matches the upstream snapshot.",
+      "model_license": "not_separately_declared_in_legacy_model_zoo_snapshot",
+      "newer_model_repository": "https://huggingface.co/isayevlab/aimnet2-wb97m-d3",
+      "newer_model_license": "MIT",
+      "newer_model_note": "Different format/interface; not a verified replacement or license proof for this exact legacy JPT file.",
+      "loader_pinning": "Existing alias may download from upstream main if missing; this manifest does not change runtime behavior.",
+      "role": "Conformer screening and preliminary relaxation; not project-retrained",
+      "calculator_distributed": false,
+      "weights_distributed": false,
+      "citation_dois": [
+        "10.1039/D4SC08572H"
+      ]
+    }
+  }
+}

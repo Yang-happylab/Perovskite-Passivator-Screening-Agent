@@ -1,0 +1,79 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local documentation and generated audit references are not distributed.
+/docs/
+
+# Local tools, editor settings and project notes.
+/devtools/
+/tests/
+/test/
+/.*/
+/*.md
+!/README*.md
+!/CLI_REFERENCE*.md
+!/OPERATIONS*.md
+!/MODEL_PROVENANCE*.md
+!/SCIENTIFIC_DEPENDENCIES*.md
+!/LICENSE_CN.md
+
+# Keep maintained experimental inputs and the verified model-training bundle.
+/data/*
+!/data/__init__.py
+!/data/inputs/
+/data/inputs/*
+!/data/inputs/training_data.csv
+!/data/inputs/device_data.csv
+!/data/inputs/posterior_device.csv
+!/data/training/
+/data/training/*
+!/data/training/baseline_v1/
+/data/training/baseline_v1/*
+!/data/training/baseline_v1/training_state.tar.gz
+!/data/training/baseline_v1/xyz_structures.tar.gz
+!/data/training/baseline_v1/manifest.json
+!/data/training/baseline_v1/README.md
+!/data/training/baseline_v1/README_CN.md
+
+# Runtime state, archives, and all generated output.
+/outputs/
+/archive/
+/pool_bo/data/
+
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+!/release/models/**/*.pt
+!/release/models/**/*.pth
+!/release/models/**/*.safetensors
+
+# Local temporary files and backup copies.
+*.tmp
+/tmp/
+bak/
+bak_*/
+bak-*/
+bak_*
+bak-*
+*backup*
+*.bak*
+*.bkp*
+*.old
+*.orig
+*.save
+*.swp
+*.swo
+*~
+
+# Secrets and machine-local settings.
+.env
+.env.*
+/config.local.toml
+*.key
+auth.json
+docs/remotekey.txt
+
+# Windows-reserved compatibility artifact.
+quantum/nul

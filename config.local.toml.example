@@ -1,0 +1,32 @@
+# Copy this file to config.local.toml and set a personal key locally.
+# config.local.toml is ignored by Git and must never be committed.
+
+[chemspider]
+api_key = ""
+
+# Optional external-model control plane. Keep this file ignored by Git.
+# Use an environment variable instead when preferred:
+#   POOL_BO_AGENT_API_KEY_FILE=/path/to/your/api-key.txt
+# A Windows X:\path\to\key.txt path is also translated for a WSL launch.
+#
+# This is a complete DeepSeek V4 Flash example. To use another
+# OpenAI-compatible provider, replace base_url, model, key_file, and any
+# provider-specific request_options below. Do not put credentials in this file
+# when an environment variable or separate local key file is available.
+[agent_api]
+base_url = "https://api.deepseek.com"
+model = "deepseek-v4-flash"
+timeout_seconds = 90
+key_file = "/path/to/your/api-key.txt"
+
+# Optional provider-specific JSON request fields. DeepSeek V4 Flash defaults
+# to thinking mode, so disable it here for a faster, lower-cost control plane.
+# Remove this table or replace it with your provider's documented options when
+# switching providers. Do not put credentials in request_options.
+[agent_api.request_options]
+temperature = 1.0
+top_p = 0.95
+
+[agent_api.request_options.thinking]
+type = "enabled"
+reasoning_effort = "max"

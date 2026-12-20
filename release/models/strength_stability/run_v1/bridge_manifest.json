@@ -1,0 +1,456 @@
+{
+  "schema_version": "strength_stability_bridge_v9_dynamic_timepoints",
+  "device": {
+    "batch_column": "Batch",
+    "batch_count": 2,
+    "time_hours": [
+      0.0,
+      24.0,
+      48.0,
+      90.0
+    ],
+    "time_labels": [
+      "0h",
+      "24h",
+      "48h",
+      "90h"
+    ],
+    "time_columns": [
+      "Time",
+      "Time.1",
+      "Time.2",
+      "Time.3"
+    ],
+    "pce_columns": [
+      "Efficiency (%)",
+      "Efficiency (%).1",
+      "Efficiency (%).2",
+      "Efficiency (%).3"
+    ],
+    "reference_curves": {
+      "1": [
+        20.504965,
+        17.145605,
+        17.63974,
+        16.774525
+      ],
+      "2": [
+        20.942635000000003,
+        19.10561,
+        17.259195,
+        17.209515
+      ]
+    },
+    "stability_definition": "vs_ref",
+    "device_rows": 132,
+    "sample_ids": 20,
+    "reference_rows": 12
+  },
+  "bridge": {
+    "schema_version": "strength_stability_bridge_v9_dynamic_timepoints",
+    "n_characterization_rows": 132,
+    "characterization_input_schema": "normalized_raw_characterization_v2",
+    "characterization_input_transformations": {
+      "PLQY_gain_vs_ref": "PLQY - 1",
+      "PLQY_aged_vs_ref": "Aged-PLQY / Aged-REF - 1",
+      "model_inputs": "log transforms of all four raw characterization columns"
+    },
+    "n_device_molecules": 20,
+    "n_overlap_molecules": 20,
+    "n_overlap_device_replicates": 120,
+    "unmatched_device_ids": [],
+    "n_characterization_without_device": 112,
+    "xrd_epsilon": 1e-06,
+    "ridge_lambda_standardized_average_loss": 0.3,
+    "model_scope": "one fixed user-selected I/R/D linear mapping plus a positive affine output calibration; no formula search; Aged-REF is used only inside R",
+    "coefficient_constraints": "none; every coefficient may be positive or negative",
+    "fit_rows": "device replicates; repeated I/R/D rows enter the Huber-L2 loss directly, while bootstrap resamples complete molecule clusters",
+    "selected_bridge_features": [
+      "I",
+      "R",
+      "D"
+    ],
+    "calibrated_plane_predictors": [
+      "symbol_u",
+      "symbol_v",
+      "symbol_d"
+    ],
+    "deployment_policy": "one fixed full-data selected-feature linear mapping with a positive affine output calibration is always written; no LOOCV deployment gate",
+    "bootstrap_interval_scope": "molecule-cluster resampling uncertainty in the fitted mapping only; not a complete per-device predictive interval",
+    "formulas": {
+      "char_log_initial_plqy": "log(PLQY)",
+      "char_log_aged_relative_plqy": "log(Aged-PLQY / Aged-REF)",
+      "char_log_xrd_ratio": "log(XRD_ratio + xrd_epsilon)",
+      "aged_relative_plqy": "Aged-PLQY / Aged-REF",
+      "symbol_u": "I = log(PLQY)",
+      "symbol_v": "R = log(Aged-PLQY / (PLQY * Aged-REF)); sample retention relative to same-batch REF retention",
+      "symbol_d": "D = -log(XRD_ratio + xrd_epsilon); structural integrity direction",
+      "relative_plqy_retention": "Aged-PLQY / (PLQY * Aged-REF) = (sample_retention / REF_retention)",
+      "device_strength": "PCE_0 / REF_0 - 1 for each device replicate",
+      "device_stability_auc": "time-normalized trapezoid AUC of (PCE_t/PCE_0)/(REF_t/REF_0)",
+      "output_calibration": "target_log = intercept + slope * linear_mapping_log, with slope >= 0"
+    },
+    "strength": {
+      "status": "calibrated",
+      "model": {
+        "predictor_names": [
+          "symbol_u",
+          "symbol_v",
+          "symbol_d"
+        ],
+        "x_center": [
+          0.6014154490574999,
+          0.26988359581286225,
+          2.0034447853417756
+        ],
+        "x_scale": [
+          0.7881451566029566,
+          0.9805333485498002,
+          0.4766405446028
+        ],
+        "y_center": 0.018866530543697198,
+        "y_scale": 0.027044277723088355,
+        "intercept_scaled": 0.5835920588070713,
+        "coefficients_scaled": [
+          1.7632095694637706,
+          -0.7492251163707427,
+          -0.4324810543939512
+        ],
+        "intercept_raw": 0.053001174805775604,
+        "coefficients_raw": [
+          0.06050247074550934,
+          -0.020664521154952292,
+          -0.024538696670781266
+        ],
+        "success": true,
+        "cost": 359.28305461409514,
+        "n_observations": 120,
+        "ridge_lambda": 0.3,
+        "ridge_alpha_effective": 36.0,
+        "coefficient_constraints": "none",
+        "standardized_signed_coefficients": {
+          "symbol_u": 1.7632095694637706,
+          "symbol_v": -0.7492251163707427,
+          "symbol_d": -0.4324810543939512
+        },
+        "standardized_importance": {
+          "symbol_u": 0.5987300571550417,
+          "symbol_v": 0.25441309105591536,
+          "symbol_d": 0.1468568517890429
+        }
+      },
+      "fit_metrics_log_scale": {
+        "r2": 0.5857182663086333,
+        "pearson_r": 0.765322328374544,
+        "spearman": 0.6353166752040824,
+        "mae": 0.09744253063688009,
+        "rmse": 0.13951765579844375,
+        "observed_std": 0.21766992136559196,
+        "predicted_std": 0.16658765103661877,
+        "prediction_spread_ratio": 0.7653223283745441,
+        "baseline_mae": 0.09950261637976855,
+        "mae_improvement_fraction": 0.020703834912499153
+      },
+      "fit_metrics_device_scale": {
+        "r2": 0.5235518905415548,
+        "pearson_r": 0.7453406332913636,
+        "spearman": 0.6353166752040824,
+        "mae": 0.08475629175796048,
+        "rmse": 0.1113073572760063,
+        "observed_std": 0.16193219765449848,
+        "predicted_std": 0.14894326220723803,
+        "prediction_spread_ratio": 0.9197878146817109,
+        "baseline_mae": 0.08043484293882527,
+        "mae_improvement_fraction": -0.05372608015685302
+      },
+      "bootstrap_requested": 1000,
+      "bootstrap_successful": 1000,
+      "bootstrap_failures": 0,
+      "coefficient_interval_raw": {
+        "symbol_u": {
+          "p05": 0.003787057252068588,
+          "median": 0.06465800272195957,
+          "p95": 0.1934734061418925,
+          "positive_fraction": 0.981,
+          "negative_fraction": 0.019,
+          "interval_crosses_zero": false
+        },
+        "symbol_v": {
+          "p05": -0.16241842954929867,
+          "median": -0.027102351301752876,
+          "p95": 0.009405627865085494,
+          "positive_fraction": 0.175,
+          "negative_fraction": 0.825,
+          "interval_crosses_zero": true
+        },
+        "symbol_d": {
+          "p05": -0.14744941134622802,
+          "median": -0.023394136723103153,
+          "p95": 0.0019547056600101604,
+          "positive_fraction": 0.08,
+          "negative_fraction": 0.92,
+          "interval_crosses_zero": true
+        }
+      },
+      "output_calibration": {
+        "family": "positive_affine_output_calibration",
+        "formula": "target_log = intercept + slope * linear_mapping_log",
+        "intercept": -0.05261054257256634,
+        "slope": 2.75118424288766,
+        "unconstrained_slope": 2.75118424288766,
+        "slope_constraint": "slope >= 0; never reverse the device ranking",
+        "n_observations": 120
+      },
+      "output_calibration_interval": {
+        "intercept": {
+          "p05": -0.16813351447767405,
+          "median": -0.026571734978538753,
+          "p95": 0.011422514489686366
+        },
+        "slope": {
+          "p05": 0.9793919832915698,
+          "median": 1.6408273902194077,
+          "p95": 7.758372456608078
+        }
+      },
+      "deployment": {
+        "status": "calibrated",
+        "active_mapping_available": true,
+        "active_model_family": "calibrated_plane_positive_affine_output",
+        "selection_basis": "one full-data selected-feature Huber-L2 linear mapping followed by a mandatory positive-slope affine output calibration",
+        "fit_metrics_log_scale": {
+          "r2": 0.5857182663086333,
+          "pearson_r": 0.765322328374544,
+          "spearman": 0.6353166752040824,
+          "mae": 0.09744253063688009,
+          "rmse": 0.13951765579844375,
+          "observed_std": 0.21766992136559196,
+          "predicted_std": 0.16658765103661877,
+          "prediction_spread_ratio": 0.7653223283745441,
+          "baseline_mae": 0.09950261637976855,
+          "mae_improvement_fraction": 0.020703834912499153
+        },
+        "fit_metrics_device_scale": {
+          "r2": 0.5235518905415548,
+          "pearson_r": 0.7453406332913636,
+          "spearman": 0.6353166752040824,
+          "mae": 0.08475629175796048,
+          "rmse": 0.1113073572760063,
+          "observed_std": 0.16193219765449848,
+          "predicted_std": 0.14894326220723803,
+          "prediction_spread_ratio": 0.9197878146817109,
+          "baseline_mae": 0.08043484293882527,
+          "mae_improvement_fraction": -0.05372608015685302
+        }
+      },
+      "calibrated_plane": {
+        "mapping_type": "selected-feature linear mapping",
+        "selected_features": [
+          "I",
+          "R",
+          "D"
+        ],
+        "predictors": [
+          "symbol_u",
+          "symbol_v",
+          "symbol_d"
+        ],
+        "fit_level": "all overlapping device replicate rows",
+        "bootstrap": "resample complete molecule clusters with all repeats retained",
+        "output_calibration": "positive affine calibration in target log space"
+      }
+    },
+    "stability": {
+      "status": "calibrated",
+      "model": {
+        "predictor_names": [
+          "symbol_u",
+          "symbol_v",
+          "symbol_d"
+        ],
+        "x_center": [
+          0.6014154490574999,
+          0.26988359581286225,
+          2.0034447853417756
+        ],
+        "x_scale": [
+          0.7881451566029566,
+          0.9805333485498002,
+          0.4766405446028
+        ],
+        "y_center": 0.008687463542421463,
+        "y_scale": 0.03943580983170444,
+        "intercept_scaled": -0.4875801120632153,
+        "coefficients_scaled": [
+          -0.43260705171891667,
+          0.5183421202603501,
+          0.3916539420959721
+        ],
+        "intercept_raw": -0.0680688519662984,
+        "coefficients_raw": [
+          -0.021646024568588367,
+          0.02084706380724536,
+          0.03240427310522884
+        ],
+        "success": true,
+        "cost": 129.11475769125394,
+        "n_observations": 120,
+        "ridge_lambda": 0.3,
+        "ridge_alpha_effective": 36.0,
+        "coefficient_constraints": "none",
+        "standardized_signed_coefficients": {
+          "symbol_u": -0.43260705171891667,
+          "symbol_v": 0.5183421202603501,
+          "symbol_d": 0.3916539420959721
+        },
+        "standardized_importance": {
+          "symbol_u": 0.32221514100754095,
+          "symbol_v": 0.38607248473229927,
+          "symbol_d": 0.29171237426015983
+        }
+      },
+      "fit_metrics_log_scale": {
+        "r2": 0.2993551103137069,
+        "pearson_r": 0.5471335397448295,
+        "spearman": 0.5149536197822425,
+        "mae": 0.058767442893611556,
+        "rmse": 0.09798609690373714,
+        "observed_std": 0.11755270352360182,
+        "predicted_std": 0.06431702678544274,
+        "prediction_spread_ratio": 0.5471335397448294,
+        "baseline_mae": 0.06555600805600427,
+        "mae_improvement_fraction": 0.10355366904881191
+      },
+      "fit_metrics_device_scale": {
+        "r2": 0.3245794074939168,
+        "pearson_r": 0.5750899461888497,
+        "spearman": 0.5149536197822425,
+        "mae": 0.06176075844318491,
+        "rmse": 0.10748060980274168,
+        "observed_std": 0.13132884215805984,
+        "predicted_std": 0.06667115351168573,
+        "prediction_spread_ratio": 0.5076657375189844,
+        "baseline_mae": 0.06884014812537925,
+        "mae_improvement_fraction": 0.10283809484692824
+      },
+      "bootstrap_requested": 1000,
+      "bootstrap_successful": 1000,
+      "bootstrap_failures": 0,
+      "coefficient_interval_raw": {
+        "symbol_u": {
+          "p05": -0.07915952834254694,
+          "median": -0.021946000703805403,
+          "p95": -0.0017936154961840753,
+          "positive_fraction": 0.034,
+          "negative_fraction": 0.966,
+          "interval_crosses_zero": false
+        },
+        "symbol_v": {
+          "p05": -0.0025397032857995775,
+          "median": 0.021665210493295457,
+          "p95": 0.05622277224190428,
+          "positive_fraction": 0.931,
+          "negative_fraction": 0.069,
+          "interval_crosses_zero": true
+        },
+        "symbol_d": {
+          "p05": 0.007338062773041999,
+          "median": 0.031260820085903286,
+          "p95": 0.06085914066298799,
+          "positive_fraction": 0.988,
+          "negative_fraction": 0.012,
+          "interval_crosses_zero": false
+        }
+      },
+      "output_calibration": {
+        "family": "positive_affine_output_calibration",
+        "formula": "target_log = intercept + slope * linear_mapping_log",
+        "intercept": -0.01052899758867707,
+        "slope": 1.7432316746658667,
+        "unconstrained_slope": 1.7432316746658667,
+        "slope_constraint": "slope >= 0; never reverse the device ranking",
+        "n_observations": 120
+      },
+      "output_calibration_interval": {
+        "intercept": {
+          "p05": -0.02854996488946292,
+          "median": -0.009336990245729999,
+          "p95": 0.005314449725125294
+        },
+        "slope": {
+          "p05": 0.9481163900480082,
+          "median": 1.496425477681909,
+          "p95": 2.6174748412618456
+        }
+      },
+      "deployment": {
+        "status": "calibrated",
+        "active_mapping_available": true,
+        "active_model_family": "calibrated_plane_positive_affine_output",
+        "selection_basis": "one full-data selected-feature Huber-L2 linear mapping followed by a mandatory positive-slope affine output calibration",
+        "fit_metrics_log_scale": {
+          "r2": 0.2993551103137069,
+          "pearson_r": 0.5471335397448295,
+          "spearman": 0.5149536197822425,
+          "mae": 0.058767442893611556,
+          "rmse": 0.09798609690373714,
+          "observed_std": 0.11755270352360182,
+          "predicted_std": 0.06431702678544274,
+          "prediction_spread_ratio": 0.5471335397448294,
+          "baseline_mae": 0.06555600805600427,
+          "mae_improvement_fraction": 0.10355366904881191
+        },
+        "fit_metrics_device_scale": {
+          "r2": 0.3245794074939168,
+          "pearson_r": 0.5750899461888497,
+          "spearman": 0.5149536197822425,
+          "mae": 0.06176075844318491,
+          "rmse": 0.10748060980274168,
+          "observed_std": 0.13132884215805984,
+          "predicted_std": 0.06667115351168573,
+          "prediction_spread_ratio": 0.5076657375189844,
+          "baseline_mae": 0.06884014812537925,
+          "mae_improvement_fraction": 0.10283809484692824
+        }
+      },
+      "calibrated_plane": {
+        "mapping_type": "selected-feature linear mapping",
+        "selected_features": [
+          "I",
+          "R",
+          "D"
+        ],
+        "predictors": [
+          "symbol_u",
+          "symbol_v",
+          "symbol_d"
+        ],
+        "fit_level": "all overlapping device replicate rows",
+        "bootstrap": "resample complete molecule clusters with all repeats retained",
+        "output_calibration": "positive affine calibration in target log space"
+      }
+    }
+  },
+  "input_issues": [],
+  "run": {
+    "created_at": "2026-12-20T22:17:43+08:00",
+    "training_data": "data/inputs/training_data.csv",
+    "device_data": "data/inputs/device_data.csv",
+    "training_data_sha256": "8f7ba3c87876548cf0c01730c55b5e483781674db5203f1a13169e357c47bd80",
+    "device_data_sha256": "b8853e5aaf48ae091cbf87c4aec2588337c5e9e1513bd767a84264344c087693",
+    "output_dir": "outputs/models/strength_stability/run_v1",
+    "seed": 20260722,
+    "ridge_lambda": 0.3,
+    "stability_definition": "vs_ref",
+    "bridge_features": [
+      "I",
+      "R",
+      "D"
+    ],
+    "plots": [
+      "outputs/models/strength_stability/run_v1/plots/01_calibrated_fit_observed_vs_predicted.png",
+      "outputs/models/strength_stability/run_v1/plots/02_standardized_coefficients.png",
+      "outputs/models/strength_stability/run_v1/plots/03_device_stability_curves.png"
+    ]
+  }
+}

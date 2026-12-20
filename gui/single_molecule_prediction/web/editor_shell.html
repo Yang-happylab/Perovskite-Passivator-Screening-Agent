@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pool_bo molecule editor</title>
+  <style>
+    html, body, #editor { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    #status { font: 13px sans-serif; padding: 8px; color: #555; }
+  </style>
+</head>
+<body>
+  <div id="status">Loading Ketcher...</div>
+  <iframe id="editor" title="Ketcher structure editor" src="vendor/ketcher/standalone/index.html" hidden></iframe>
+  <script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+  <script>
+    (() => {
+      const iframe = document.getElementById("editor");
+      const status = document.getElementById("status");
+      let bridge = null;
+      let editorReady = false;
+
+      function notifyError(requestId, error) {
+        const message = error && error.message ? error.message : String(error);
+        if (bridge) bridge.editorError(String(requestId || ""), message);
+      }
+
+      async function waitForEditor() {
+        for (let attempt = 0; attempt < 240; attempt += 1) {
+          const api = iframe.contentWindow && iframe.contentWindow.ketcher;
+          if (api && typeof api.getSmiles === "function" && typeof api.setMolecule === "function") {
+            editorReady = true;
+            iframe.hidden = false;
+            status.hidden = true;
+            if (bridge) bridge.editorReady("3.17.0");
+            return;
+          }
+          await new Promise((resolve) => window.setTimeout(resolve, 250));
+        }
+        status.textContent = "Ketcher did not become ready. See the desktop application status.";
+        notifyError("", new Error("Ketcher editor startup timed out"));
+      }
+
+      window.poolBoEditor = {
+        async setMolecule(smiles) {
+          try {
+            if (!editorReady) throw new Error("Ketcher editor is not ready");
+            await iframe.contentWindow.ketcher.setMolecule(smiles || "");
+          } catch (error) {
+            notifyError("set_molecule", error);
+          }
+        },
+        async exportSmiles(requestId) {
+          try {
+            if (!editorReady) throw new Error("Ketcher editor is not ready");
+            const smiles = await iframe.contentWindow.ketcher.getSmiles();
+            bridge.smilesExported(String(requestId), String(smiles || ""));
+          } catch (error) {
+            notifyError(requestId, error);
+          }
+        }
+      };
+
+      new QWebChannel(qt.webChannelTransport, (channel) => {
+        bridge = channel.objects.editorBridge;
+        if (editorReady) bridge.editorReady("3.17.0");
+      });
+      waitForEditor();
+    })();
+  </script>
+</body>
+</html>

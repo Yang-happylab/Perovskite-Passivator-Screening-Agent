@@ -1,0 +1,24 @@
+{
+  "schema": "final_outer_oof_gate_v1",
+  "target_key": "stability",
+  "status": "passed",
+  "n_rows": 132,
+  "source": "selected_model_oof.csv:oof_prediction",
+  "oof_sha256": "9fd7308a5a420caccb2e5ca490a13ecf2166c7b73dad98452605890d4b02269d",
+  "metrics": {
+    "r2": 0.07581857041686912,
+    "spearman": 0.30824458787496145,
+    "std_ratio": 0.3120999683168756
+  },
+  "thresholds": {
+    "r2": 0.03,
+    "spearman": 0.2,
+    "std_ratio": 0.25
+  },
+  "failed_checks": [],
+  "deployment_candidate_id": "ridge_q18_b0",
+  "estimand": "nested_repeated_kfold_selection_given_bridge_labels",
+  "outer_folds": 5,
+  "outer_repeats": 50,
+  "random_state": 42
+}

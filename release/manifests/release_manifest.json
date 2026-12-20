@@ -1,0 +1,247 @@
+{
+  "release_schema": "pool_bo_selected_release_v2",
+  "created_at": "2026-12-20T14:32:18.313969+00:00",
+  "assets": [
+    {
+      "path": "calibration/calibration_extended.pkl",
+      "restore_path": "data/state/fixed/calibration/calibration_extended.pkl",
+      "size": 1865,
+      "sha256": "c5ce9c52cbb82a09a7ba3da5077c329cd940b6de246fc46aa1e9a52138a0cbde"
+    },
+    {
+      "path": "calibration/xtb_calibration.pkl",
+      "restore_path": "data/state/fixed/calibration/xtb_calibration.pkl",
+      "size": 486,
+      "sha256": "2e169f8431aa5f4e6b612fedee989258ad951e556ffd428305e965c8d851fea0"
+    },
+    {
+      "path": "models/mollama/latest.json",
+      "restore_path": "outputs/models/mollama/latest.json",
+      "size": 62,
+      "sha256": "b5af861a0260a5e2d2c9c1f966e0cf2a25df9dbf38dcb752e19a71a50d9db2f1"
+    },
+    {
+      "path": "models/mollama/mollama_v1/adapter/README.md",
+      "restore_path": "outputs/models/mollama/mollama_v1/adapter/README.md",
+      "size": 1537,
+      "sha256": "fbc6f681487bf0c5b252b7e19b1eb5b262a38d67596248c2a0bedba9e81caa37"
+    },
+    {
+      "path": "models/mollama/mollama_v1/adapter/adapter_config.json",
+      "restore_path": "outputs/models/mollama/mollama_v1/adapter/adapter_config.json",
+      "size": 1093,
+      "sha256": "53447c65fe51bddd67edf9754e80ce40de4011b6f5ef38e9026fbe54c657c7c0"
+    },
+    {
+      "path": "models/mollama/mollama_v1/adapter/adapter_model.safetensors",
+      "restore_path": "outputs/models/mollama/mollama_v1/adapter/adapter_model.safetensors",
+      "size": 50503544,
+      "sha256": "9af7712a4ed53b09e355cf4d8b2c4271576b9d1e8eea05a9c762c2ab02289cda"
+    },
+    {
+      "path": "models/mollama/mollama_v1/adapter/tokenizer.json",
+      "restore_path": "outputs/models/mollama/mollama_v1/adapter/tokenizer.json",
+      "size": 35527,
+      "sha256": "7e9db93b49c335ac6e7898ebf59eda822b63a5648cc643d6fbb60e763f3edd5c"
+    },
+    {
+      "path": "models/mollama/mollama_v1/adapter/tokenizer_config.json",
+      "restore_path": "outputs/models/mollama/mollama_v1/adapter/tokenizer_config.json",
+      "size": 372,
+      "sha256": "4c84f028dfca130e72d4096b242f3793c19b34a3eaadb5a32e0747166507f193"
+    },
+    {
+      "path": "models/mollama/releases/mollama_v1.json",
+      "restore_path": "outputs/models/mollama/releases/mollama_v1.json",
+      "size": 623,
+      "sha256": "d01e78a077f727d995e8adb8773a3a5c8bcd9d0317c3e21875a5bc75586ceefe"
+    },
+    {
+      "path": "models/predictive/train_v1/model_manifest.json",
+      "restore_path": "outputs/models/predictive/train_v1/model_manifest.json",
+      "size": 2262,
+      "sha256": "515998d421058849d8419c6e905197bcb30d5e6cef4d0714523308b56d5f9547"
+    },
+    {
+      "path": "models/predictive/train_v1/pca_preprocessor.pkl",
+      "restore_path": "outputs/models/predictive/train_v1/pca_preprocessor.pkl",
+      "size": 151713,
+      "sha256": "f0a2e0b3bf3b4cc75c3c1050fc7275e1069ea9239f1b095ae50b420cf28caef4"
+    },
+    {
+      "path": "models/predictive/train_v1/progress.json",
+      "restore_path": "outputs/models/predictive/train_v1/progress.json",
+      "size": 418,
+      "sha256": "1f0ac0dc4f32996fab8ca83e340ed47203a5a6c73cf25af1ed5307077f2724f6"
+    },
+    {
+      "path": "models/predictive/train_v1/stability/final_oof_gate.json",
+      "restore_path": "outputs/models/predictive/train_v1/stability/final_oof_gate.json",
+      "size": 654,
+      "sha256": "21b4b1175532f75774896540194f94d6aa828cfe8dd6e5b825058dffdf90f306"
+    },
+    {
+      "path": "models/predictive/train_v1/stability/model.pkl",
+      "restore_path": "outputs/models/predictive/train_v1/stability/model.pkl",
+      "size": 5711,
+      "sha256": "a4951ddb1ff784216ce8123613c0adc95a0ca6954b22e31b7db61d4159663175"
+    },
+    {
+      "path": "models/predictive/train_v1/stability/selected_model_oof.csv",
+      "restore_path": "outputs/models/predictive/train_v1/stability/selected_model_oof.csv",
+      "size": 19975,
+      "sha256": "9fd7308a5a420caccb2e5ca490a13ecf2166c7b73dad98452605890d4b02269d"
+    },
+    {
+      "path": "models/predictive/train_v1/strength/final_oof_gate.json",
+      "restore_path": "outputs/models/predictive/train_v1/strength/final_oof_gate.json",
+      "size": 663,
+      "sha256": "6c53439855cbc00ea88003e6f85d2cd9c4f9820a6543467fdcf3330d8f56e0e4"
+    },
+    {
+      "path": "models/predictive/train_v1/strength/model.pkl",
+      "restore_path": "outputs/models/predictive/train_v1/strength/model.pkl",
+      "size": 1444493,
+      "sha256": "a3737acb30989267b8c95d48e3425f694601560d13d472ca025ca8c3491669b0"
+    },
+    {
+      "path": "models/predictive/train_v1/strength/selected_model_oof.csv",
+      "restore_path": "outputs/models/predictive/train_v1/strength/selected_model_oof.csv",
+      "size": 20511,
+      "sha256": "e1c2401069171a48c86bc805137b28c807f19bc86790e2298fbe64264c7f290b"
+    },
+    {
+      "path": "models/predictive/train_v1/training_context.json",
+      "restore_path": "outputs/models/predictive/train_v1/training_context.json",
+      "size": 326,
+      "sha256": "67130a5a03a905785914be3fa5a9424a75cc978ea7aed75e5e2d6fe2ff2214f7"
+    },
+    {
+      "path": "models/predictive/train_v1/uncertainty/ad_feature_spaces.json",
+      "restore_path": "outputs/models/predictive/train_v1/uncertainty/ad_feature_spaces.json",
+      "size": 1149,
+      "sha256": "1c99c68e49a51122b2e1a0676f1ccf6fa3bbd22553830c78999185877bc6470c"
+    },
+    {
+      "path": "models/predictive/train_v1/uncertainty/ad_scorers.pkl",
+      "restore_path": "outputs/models/predictive/train_v1/uncertainty/ad_scorers.pkl",
+      "size": 70833,
+      "sha256": "c989217497e6fb53e23d6a99be83dc987179fa08f2551b9d4af5ac00c91e6212"
+    },
+    {
+      "path": "models/predictive/train_v1/uncertainty/residual_floor.json",
+      "restore_path": "outputs/models/predictive/train_v1/uncertainty/residual_floor.json",
+      "size": 74,
+      "sha256": "ddc5816c93bf98791b20cb9bda9fea517a9a8eaa44267db5f5194b6953aa159d"
+    },
+    {
+      "path": "models/predictive/train_v1/uncertainty/uncertainty_config.json",
+      "restore_path": "outputs/models/predictive/train_v1/uncertainty/uncertainty_config.json",
+      "size": 283,
+      "sha256": "4618755ccc1ec8baef39980ef139d64b01c0263f63153ce9d60ab244116390e4"
+    },
+    {
+      "path": "models/strength_stability/run_v1/bridge_manifest.json",
+      "restore_path": "outputs/models/strength_stability/run_v1/bridge_manifest.json",
+      "size": 16033,
+      "sha256": "3e28174ed0ccd1e575b89e5b8fa25c80c96108cebf3fcedf13daa534846d4dc2"
+    },
+    {
+      "path": "models/strength_stability/run_v1/characterization_strength_stability.csv",
+      "restore_path": "outputs/models/strength_stability/run_v1/characterization_strength_stability.csv",
+      "size": 91238,
+      "sha256": "5192a46fde4355e4bc0b10b10d9c79be6a77e18f0b2f0d2d7a4022d0cd11f983"
+    },
+    {
+      "path": "models/unimol2/latest.json",
+      "restore_path": "outputs/models/unimol2/latest.json",
+      "size": 62,
+      "sha256": "82de77210ca301a52a11bbb7c4e6467c157cd5c77210a6a0bd45b76b2bd54c3d"
+    },
+    {
+      "path": "models/unimol2/releases/unimol2_v1.json",
+      "restore_path": "outputs/models/unimol2/releases/unimol2_v1.json",
+      "size": 584,
+      "sha256": "ab3d71f0cefa0b441bc034511fa961ce64115b393f7dae743b2f8fa604d92509"
+    },
+    {
+      "path": "models/unimol2/unimol2_v1/best.pt",
+      "restore_path": "outputs/models/unimol2/unimol2_v1/best.pt",
+      "size": 2163605,
+      "sha256": "52e5b0a591b1badb2346953f78efed66f978bd89ba3bfd1a1437f7c53f098e39"
+    },
+    {
+      "path": "models/unimol2/unimol2_v1/inference_bundle.json",
+      "restore_path": "outputs/models/unimol2/unimol2_v1/inference_bundle.json",
+      "size": 2570,
+      "sha256": "52a5b5656c8cc254759574ed693cccca5229e1a51fb08656af2171ee51a0455a"
+    },
+    {
+      "path": "models/unimol2/unimol2_v1/split_manifest.json",
+      "restore_path": "outputs/models/unimol2/unimol2_v1/split_manifest.json",
+      "size": 1100748,
+      "sha256": "05733883670ef44f58a0f1ef828047f23580b234418bbf9345339df7c2419438"
+    },
+    {
+      "path": "recommendations/run_v1/candidate_predictions_raw.csv",
+      "restore_path": "outputs/predictions/run_v1/candidate_predictions_raw.csv",
+      "size": 14487760,
+      "sha256": "00bd70fa30f066eeb7fc29812b597bea0823897b170c9a11818789710989f873"
+    },
+    {
+      "path": "recommendations/run_v1/candidate_recommendation_reserve.csv",
+      "restore_path": "outputs/predictions/run_v1/candidate_recommendation_reserve.csv",
+      "size": 30995,
+      "sha256": "0ed1513daef0840c1ad58330f16211b02696b59795a8c0a90adf5bb15f5cc35c"
+    },
+    {
+      "path": "recommendations/run_v1/candidate_recommendations.csv",
+      "restore_path": "outputs/predictions/run_v1/candidate_recommendations.csv",
+      "size": 67814,
+      "sha256": "994c62b0cceb473097614709beb1e26d8ffe80956b754971ea0c0f97ac9f3d70"
+    },
+    {
+      "path": "recommendations/run_v1/commercial_recommendation_sources.csv",
+      "restore_path": "outputs/predictions/run_v1/commercial_recommendation_sources.csv",
+      "size": 7627,
+      "sha256": "e384774a74532456dae13dc2042ccf77f60373dff53b83bd489e02967dbe3553"
+    },
+    {
+      "path": "recommendations/run_v1/paired_refits.npz",
+      "restore_path": "outputs/predictions/run_v1/paired_refits.npz",
+      "size": 3701200,
+      "sha256": "9a53e2adbe9d267b48ce5fca7452a353514113af131d7e9c82669134d05b3e0f"
+    },
+    {
+      "path": "recommendations/run_v1/prediction_diversity_audit.json",
+      "restore_path": "outputs/predictions/run_v1/prediction_diversity_audit.json",
+      "size": 1924,
+      "sha256": "0f4988b64f993f5eef1cb3e86696030b4e632807d38bd9423adfc9038ba61456"
+    },
+    {
+      "path": "recommendations/run_v1/prediction_numeric_guard.json",
+      "restore_path": "outputs/predictions/run_v1/prediction_numeric_guard.json",
+      "size": 425,
+      "sha256": "0b620acd23cae13496f5e8bff401eaf885caac0768c061605113c551989660d6"
+    },
+    {
+      "path": "recommendations/run_v1/recommendation_selection_summary.json",
+      "restore_path": "outputs/predictions/run_v1/recommendation_selection_summary.json",
+      "size": 2369,
+      "sha256": "3ff3c3a257ff6631df91472a9d1111cc79ae6ed8248dc34a17c94be314f6527b"
+    },
+    {
+      "path": "recommendations/run_v1/run_manifest.json",
+      "restore_path": "outputs/predictions/run_v1/run_manifest.json",
+      "size": 713,
+      "sha256": "22c762ecfdcc251d4c3118e1e0a7ac1853b2a9070a7ebba7774a573d60890996"
+    },
+    {
+      "path": "state/strength_stability/latest_calibrated_targets.json",
+      "restore_path": "data/state/strength_stability/latest_calibrated_targets.json",
+      "size": 810,
+      "sha256": "1132428e76e5a049fcb108f398c9d95ccb6ee33280c166f190a6328a298bfb7f"
+    }
+  ],
+  "screening_version": "v1"
+}

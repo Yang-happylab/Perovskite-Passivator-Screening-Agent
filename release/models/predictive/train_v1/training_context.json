@@ -1,0 +1,6 @@
+{
+  "schema_version": "training_context_v1",
+  "training_data_sha256": "8f7ba3c87876548cf0c01730c55b5e483781674db5203f1a13169e357c47bd80",
+  "target_state_sha256": "1132428e76e5a049fcb108f398c9d95ccb6ee33280c166f190a6328a298bfb7f",
+  "target_asset_sha256": "5192a46fde4355e4bc0b10b10d9c79be6a77e18f0b2f0d2d7a4022d0cd11f983"
+}

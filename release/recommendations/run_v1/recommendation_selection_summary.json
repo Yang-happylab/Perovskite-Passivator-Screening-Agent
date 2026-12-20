@@ -1,0 +1,91 @@
+{
+  "policy": "commercial_virtual_paired_refit_v1",
+  "quota_per_library": 20,
+  "quota_per_tier": 10,
+  "selected_total": 45,
+  "untested_selected_total": 40,
+  "experimental_selected_total": 5,
+  "reserve_total": 24,
+  "quadrants": [
+    {
+      "quadrant": "commercial_low_risk_steady",
+      "library": "commercial",
+      "tier": "conservative",
+      "mode": "low_risk_steady",
+      "quota": 10,
+      "qualified": 54,
+      "selected": 10,
+      "experimental_selected": 5,
+      "reserve": 6,
+      "shortfall": 0
+    },
+    {
+      "quadrant": "commercial_high_risk_high_return",
+      "library": "commercial",
+      "tier": "exploratory",
+      "mode": "high_risk_high_return",
+      "quota": 10,
+      "qualified": 96,
+      "selected": 10,
+      "experimental_selected": 0,
+      "reserve": 6,
+      "shortfall": 0
+    },
+    {
+      "quadrant": "virtual_low_risk_steady",
+      "library": "virtual",
+      "tier": "conservative",
+      "mode": "low_risk_steady",
+      "quota": 10,
+      "qualified": 81,
+      "selected": 10,
+      "experimental_selected": 0,
+      "reserve": 6,
+      "shortfall": 0
+    },
+    {
+      "quadrant": "virtual_high_risk_high_return",
+      "library": "virtual",
+      "tier": "exploratory",
+      "mode": "high_risk_high_return",
+      "quota": 10,
+      "qualified": 102,
+      "selected": 10,
+      "experimental_selected": 0,
+      "reserve": 6,
+      "shortfall": 0
+    }
+  ],
+  "candidate_input": {
+    "source": "certified",
+    "scan_id": "scan_20261218_125259_280876",
+    "manifest_sha256": "f00e429e489320cd71c66d706fef48718e15c9cf46142c64bb84b679111c6ec4",
+    "counts": {
+      "virtual": 19538,
+      "commercial": 4636
+    },
+    "supplier_catalog": false
+  },
+  "paired_refits": {
+    "folds": 5,
+    "repeats": 50,
+    "first_seed": 42,
+    "refits": 250,
+    "priority": {
+      "conservative": "joint_improvement_frequency",
+      "exploratory": "mean_joint_gain"
+    },
+    "invalid_contribution": 0,
+    "strength_reference": 0.0,
+    "stability_reference": 1.0,
+    "max_required_missing": 0.2,
+    "max_ad_ratio": 2.0,
+    "fixed_predictors": {
+      "strength": "lgbm_ridge_blend_q20_b0",
+      "stability": "ridge_q18_b0"
+    },
+    "draw_file": "paired_refits.npz",
+    "draw_sha256": "9a53e2adbe9d267b48ce5fca7452a353514113af131d7e9c82669134d05b3e0f"
+  },
+  "safe_hvi_residual_gp_oof_floors": {}
+}

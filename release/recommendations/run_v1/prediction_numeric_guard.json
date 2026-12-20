@@ -1,0 +1,18 @@
+{
+  "source": "strict_oof",
+  "span_multiplier": 10.0,
+  "targets": {
+    "strength": {
+      "mean_lower": -1.795573469208241,
+      "mean_upper": 1.6895344373354533,
+      "sigma_upper": 1.8175432382746513
+    },
+    "stability": {
+      "mean_lower": 0.09366010411323933,
+      "mean_upper": 1.9171766911177726,
+      "sigma_upper": 0.9256470162683076
+    }
+  },
+  "eligible_count": 23688,
+  "numerical_outlier_count": 0
+}

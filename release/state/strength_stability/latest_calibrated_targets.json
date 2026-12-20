@@ -1,0 +1,17 @@
+{
+  "schema_version": "strength_stability_active_targets_v1",
+  "created_at": "2026-12-20T22:17:43+08:00",
+  "target_asset": "outputs/models/strength_stability/run_v1/characterization_strength_stability.csv",
+  "bridge_manifest": "outputs/models/strength_stability/run_v1/bridge_manifest.json",
+  "training_data": "data/inputs/training_data.csv",
+  "training_data_sha256": "8f7ba3c87876548cf0c01730c55b5e483781674db5203f1a13169e357c47bd80",
+  "device_data": "data/inputs/device_data.csv",
+  "device_data_sha256": "b8853e5aaf48ae091cbf87c4aec2588337c5e9e1513bd767a84264344c087693",
+  "stability_definition": "vs_ref",
+  "bridge_features": [
+    "I",
+    "R",
+    "D"
+  ],
+  "rollback_command": "python -m pool_bo.scripts.build_strength_stability --stability-definition self_retention --bridge-features I R D"
+}

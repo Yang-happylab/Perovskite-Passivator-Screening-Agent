@@ -1,0 +1,54 @@
+{
+  "version": "16.0-nested-selection",
+  "model_contract": "bo_adaptive_pca_m2_q3_v1",
+  "data_contract_schema": "pool_bo_data_contract_v1",
+  "identity_version": "m2",
+  "identity_contract": "m2_local_cation_head_resonance_v2",
+  "quantum_signature": "qf_d21c436ec4a8f6e683e656f5",
+  "fragment_descriptor_schema": "head_tail_fraction_v2",
+  "calibration_signature": "cal1_4183d2dcfb6dfc150e42447e",
+  "calibration_atom_mapping_contract": "dft_fchk_atom_mapping_v1",
+  "feature_contract": "nested_kfold_scalar_descriptors_q20_v19",
+  "targets": [
+    "Strength",
+    "Stability_AUC"
+  ],
+  "target_keys": [
+    "strength",
+    "stability"
+  ],
+  "timestamp": "2026-12-20T22:23:09.813431",
+  "ensemble_size": 50,
+  "requested_ensemble_size": 50,
+  "model_type": "descriptor-only family committees: PCA Ridge, PLS-Ridge, fold-target-standardized stochastic LGBM, fixed 75/25 LGBM-Ridge blend, residual GP, residual-GP nearby-q committee; optional strict inner-OOF positive affine calibration",
+  "n_training_samples": 132,
+  "pca_max_components": 20,
+  "outer_folds": 5,
+  "target_workers": 1,
+  "outer_fold_workers": 12,
+  "total_gp_candidate_workers": 8,
+  "parallelism": "strict OOF outer folds run in a bounded process pool; each fold has isolated preprocessing and single-threaded candidate fits; target-level concurrency is disabled while that pool is active",
+  "selection_protocol": "nested_repeated_kfold_selection_given_bridge_labels",
+  "outer_seed": 42,
+  "label_scope": "conditional_on_fitted_device_bridge",
+  "selected_model_by_target": {
+    "Strength": "PCA-LGBM/Ridge fixed blend",
+    "Stability_AUC": "PCA-Ridge"
+  },
+  "selected_components_by_target": {
+    "Strength": 20,
+    "Stability_AUC": 18
+  },
+  "validation_seeds": 50,
+  "lgbm_committee_members": 50,
+  "lgbm_ridge_blend_weight": 0.75,
+  "label_weighting": "unweighted fit with bootstrap intervals recorded separately",
+  "uncertainty_config": {
+    "method": "target_model_sigma_plus_target_oof_floor_plus_target_ad",
+    "ad_k": 5,
+    "ad_threshold_percentile": 95.0,
+    "ad_scope": "one saved PCA space per serialized deployment candidate",
+    "blend_disagreement": "LGBM/Ridge mean disagreement when the fixed blend is selected"
+  },
+  "elapsed_seconds": 323.61240243911743
+}

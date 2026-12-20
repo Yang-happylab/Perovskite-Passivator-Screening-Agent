@@ -1,0 +1,9 @@
+{
+  "editor": "Ketcher standalone",
+  "version": "3.17.0",
+  "download_url": "https://lifescience.opensource.epam.com/downloads/ketcher/ketcher-v3.17.0/ketcher-standalone-3.17.0.zip",
+  "archive_sha256": "302c09ff8688cf03cc43feb767e75273353eb050741dda88718a6cf78525a789",
+  "license": "Apache-2.0",
+  "trimmed_unused_entrypoints": true,
+  "entrypoint": "vendor/ketcher/standalone/index.html"
+}

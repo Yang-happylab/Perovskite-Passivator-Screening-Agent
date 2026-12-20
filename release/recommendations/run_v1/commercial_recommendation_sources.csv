@@ -1,0 +1,38 @@
+mol_id,vendor,vendor_product_code,source_cas,source_name_en,source_name_cn,supplier_smiles,form_rule
+m2_17c64bbc1a240b99e8407535,bide,BD119190,1190-53-0,1-Butylbiguanide hydrochloride,丁二胍盐酸盐,,acid_salt_hydrochloride
+m2_82e7d3ec207cdc49225e49ec,bide,BD5145,2113-05-5,1-(3-Chlorophenyl)biguanide hydrochloride,1-(3-氯苯基)双胍盐酸盐,,acid_salt_hydrochloride
+m2_126f2343cfdcd715230de2d8,bide,BD244660,1204818-19-8,"(R)-3-Amino-4-(2,4,5-trifluorophenyl)butanoic acid hydrochloride","(R)-3-氨基-4-(2,4,5-三氟苯基)丁酸盐酸盐",,acid_salt_hydrochloride
+m2_3e4cce0c2885a3f3c24370b3,bide,BD631115,2044705-61-3,(S)-3-Aminopentanoic acid hydrochloride,(S)-3-氨基戊酸盐酸盐,,acid_salt_hydrochloride
+m2_17c64bbc1a240b99e8407535,leyan,1176777,1190-53-0,Buformin (hydrochloride),盐酸丁双胍,NC(NC(NCCCC)=N)=N.[H]Cl,acid_salt_hydrochloride
+m2_82e7d3ec207cdc49225e49ec,leyan,1090233,2113-05-5,m-CPBG (hydrochloride),1-(3-氯苯基)双胍盐酸盐,NC(NC(NC1=CC=CC(Cl)=C1)=N)=N.Cl,acid_salt_hydrochloride
+m2_57d4418361e4c64957cfcc07,leyan,1232543,1956390-06-9,1-(5-Aminothiazol-2-yl)guanidine hydrochloride,1-(5-氨基噻唑-2-基)胍盐酸盐,NC(NC1=NC=C(N)S1)=N.[H]Cl,acid_salt_hydrochloride
+m2_b17c3f12a2cfad5935b0e490,leyan,2001060,112677-41-5,"1-(2,6-Difluorophenyl)guanidine hydrochloride","1-(2,6-二氟苯基)胍盐酸盐",Cl.FC1=CC=CC(F)=C1NC(=N)N,acid_salt_hydrochloride
+m2_9695e1ce78aadf510f936a5d,leyan,1412307,1286277-20-0,N-Pyridin-4-yl-guanidine dihydrochloride,N-吡啶-4-基-胍二盐酸盐,NC(NC1=CC=NC=C1)=N.[H]Cl.[H]Cl,acid_salt_hydrochloride
+m2_09c86c7bb96bf8978f67055e,leyan,1585529,2267-49-4,1-(3-Fluorophenyl)biguanide hydrochloride,1-(3-氟苯基)双胍 盐酸盐,Cl.FC1=CC=CC(=C1)NC(=N)NC(=N)N,acid_salt_hydrochloride
+m2_af0f13bfb9b86d3b5533d857,leyan,2040860,76635-15-9,"1-(3,5-Dichlorophenyl)guanidine hydrochloride","1-(3,5-二氯苯基)盐酸胍",Cl.ClC=1C=C(Cl)C=C(C1)NC(=N)N,acid_salt_hydrochloride
+m2_cb38a6dd73fbd8178c1336d1,leyan,1305654,19579-35-2,1-Carbamimidamido-n-(2-methoxyphenyl)methanimidamide hydrochloride,1-氨基甲酰氨基-n-(2-甲氧基苯基)甲亚胺酰胺盐酸盐,COC1=CC=CC=C1NC(=N)NC(=N)N.Cl,acid_salt_hydrochloride
+m2_742d55a036085d5f9a997ea3,leyan,1305701,4838-56-6,1-Carbamimidamido-n-(4-methoxyphenyl)methanimidamide hydrochloride,1-氨基甲酰氨基-n-(4-甲氧基苯基)甲亚胺酰胺盐酸盐,N=C(NC(N)=N)NC1=CC=C(OC)C=C1.[H]Cl,acid_salt_hydrochloride
+m2_8257cf7e7d96c55e576d9cd3,leyan,1302691,242475-27-0,"1-Carbamimidamido-N-(2,6-difluorophenyl)methanimidamide hydrochloride","1-氨基甲酰氨基-N-(2,6-二氟苯基)甲亚胺盐酸盐",N=C(NC(N)=N)NC1=C(F)C=CC=C1F.[H]Cl,acid_salt_hydrochloride
+m2_f9f1a46cd8d9345ff42f01b1,leyan,1644012,66088-52-6,"1-(2,4-Difluorophenyl)biguanide hydrochloride","1-(2,4-二氟苯基)双胍盐酸盐",FC1=CC=C(C(F)=C1)NC(NC(N)=N)=N.Cl,acid_salt_hydrochloride
+m2_fcf371e8dd5bb186ccbd0507,leyan,1305690,915071-41-9,"N-(3-chloro-4-fluorophenyl)-Imidodicarbonimidic diamide,hydrochloride (1:1)",N-(3-氯-4-氟苯基)-亚氨基二碳酰亚胺二酰胺盐酸盐(1:1),C1=CC(=C(C=C1NC(=N)NC(=N)N)Cl)F.Cl,acid_salt_hydrochloride
+m2_b86fca0e56a7fcdc9ac72f05,leyan,1755174,1030829-65-2,1-(3-cHloro-2-fluorophenyl)biguanide hydrochloride,1-(3-氯-2-氟苯基)双胍盐酸盐,FC1=C(NC(NC(N)=N)=N)C=CC=C1Cl.Cl,acid_salt_hydrochloride
+m2_8334ce4f61dd9f88c69fa34d,leyan,1516879,1417566-98-3,"1-(Benzo[d][1,3]dioxol-5-yl)guanidine sulfate","1-(苯并[d][1,3]二氧戊环-5-基)胍硫酸盐",C1=CC2=C(C=C1NC(=N)N)OCO2.OS(=O)(=O)O,acid_salt_nonhalide
+m2_ffa37d7d9f8cf3b1a0af4aa2,leyan,1585470,175205-04-6,"1-(3,5-Dichlorophenyl)biguanide hydrochloride","1-(3,5-二氯苯基)双胍 盐酸盐",Cl.ClC=1C=C(Cl)C=C(C1)NC(=N)NC(=N)N,acid_salt_hydrochloride
+m2_5aa35d971a1a21140525c6d4,leyan,1941272,1956426-44-0,"tert-Butyl (3-methyl-4-oxo-1,3,7-triazaspiro[4.4]non-1-en-2-yl)carbamate oxalate","(3-甲基-4-氧代-1,3,7-三氮杂螺[4.4]非-1-烯-2-基)氨基甲酸草酸叔丁酯",CC(C)(C)OC(=O)NC1=NC2(CCNC2)C(=O)N1C.C(=O)(C(=O)O)O,acid_salt_nonhalide
+m2_5cc2aa6aa7f7e838dc9246ce,leyan,1225181,99306-64-6,Boc-Arg-pNa.HCl,(S)-(5-胍基-1-((4-硝基苯基)氨基)-1-氧代戊烷-2-基)氨基甲酸叔丁酯盐酸盐,CC(C)(OC(N[C@H](C(NC1=CC=C([N+]([O-])=O)C=C1)=O)CCCNC(N)=N)=O)C.Cl,acid_salt_hydrochloride
+m2_1c7e0b8b59e2744cd3d00382,leyan,2222577,1272756-56-5,Ethyl 2-(2-guanidinothiazol-4-yl)acetate hydrochloride,2-(2-胍基噻唑-4-基)乙酸乙酯盐酸盐,Cl.O=C(OCC)CC=1N=C(SC1)NC(=N)N,acid_salt_hydrochloride
+m2_aa585ee413aa56c7db99a9db,leyan,1837172,1243440-71-2,Tert-butyl N-(1-carbamimidoylpiperidin-4-yl)carbamate;hydrochloride,N-(1-甲脒基哌啶-4-基)氨基甲酸叔丁酯盐酸盐,Cl.CC(C)(C)OC(=O)NC1CCN(CC1)C(N)=N,acid_salt_hydrochloride
+m2_97e1402bbac767e6a16b4169,leyan,1409563,1187929-36-7,"2,4,5-Trifluorobenzimidamide hydrochloride","2,4,5-三氟苯酰亚胺盐酸盐",C1=C(C(=CC(=C1F)F)F)C(=N)N.Cl,acid_salt_hydrochloride
+m2_65b0afb35c5f0daf96e83ddc,leyan,1759594,1187929-42-5,"2,3,4-Trifluorobenzimidamide hydrochloride","2,3,4-三氟苯甲脒盐酸盐",C1=CC(=C(C(=C1C(=N)N)F)F)F.Cl,acid_salt_hydrochloride
+m2_8b574995cbee285ce2da71b1,leyan,1712501,2225142-39-0,2-(4-Bromo-1H-pyrazol-1-yl)acetimidamide (hydrochloride),2-(4-溴-1H-吡唑-1-基)乙酰亚胺(盐酸盐),N=C(N)CN1N=CC(Br)=C1.[H]Cl,acid_salt_hydrochloride
+m2_6f37fb6a52a3309293ab83c8,leyan,1512460,1187927-16-7,"2,3,4,5,6-Pentafluorobenzimidamide hydrochloride","2,3,4,5,6-五氟苯甲脒盐酸盐",C1(=C(C(=C(C(=C1F)F)F)F)F)C(=N)N.Cl,acid_salt_hydrochloride
+m2_17c64bbc1a240b99e8407535,leyan,1176777,1190-53-0,Buformin (hydrochloride),盐酸丁双胍,NC(NC(NCCCC)=N)=N.[H]Cl,acid_salt_hydrochloride
+m2_82e7d3ec207cdc49225e49ec,leyan,1090233,2113-05-5,m-CPBG (hydrochloride),1-(3-氯苯基)双胍盐酸盐,NC(NC(NC1=CC=CC(Cl)=C1)=N)=N.Cl,acid_salt_hydrochloride
+m2_09c86c7bb96bf8978f67055e,leyan,1585529,2267-49-4,1-(3-Fluorophenyl)biguanide hydrochloride,1-(3-氟苯基)双胍 盐酸盐,Cl.FC1=CC=CC(=C1)NC(=N)NC(=N)N,acid_salt_hydrochloride
+m2_cb38a6dd73fbd8178c1336d1,leyan,1305654,19579-35-2,1-Carbamimidamido-n-(2-methoxyphenyl)methanimidamide hydrochloride,1-氨基甲酰氨基-n-(2-甲氧基苯基)甲亚胺酰胺盐酸盐,COC1=CC=CC=C1NC(=N)NC(=N)N.Cl,acid_salt_hydrochloride
+m2_742d55a036085d5f9a997ea3,leyan,1305701,4838-56-6,1-Carbamimidamido-n-(4-methoxyphenyl)methanimidamide hydrochloride,1-氨基甲酰氨基-n-(4-甲氧基苯基)甲亚胺酰胺盐酸盐,N=C(NC(N)=N)NC1=CC=C(OC)C=C1.[H]Cl,acid_salt_hydrochloride
+m2_8257cf7e7d96c55e576d9cd3,leyan,1302691,242475-27-0,"1-Carbamimidamido-N-(2,6-difluorophenyl)methanimidamide hydrochloride","1-氨基甲酰氨基-N-(2,6-二氟苯基)甲亚胺盐酸盐",N=C(NC(N)=N)NC1=C(F)C=CC=C1F.[H]Cl,acid_salt_hydrochloride
+m2_f9f1a46cd8d9345ff42f01b1,leyan,1644012,66088-52-6,"1-(2,4-Difluorophenyl)biguanide hydrochloride","1-(2,4-二氟苯基)双胍盐酸盐",FC1=CC=C(C(F)=C1)NC(NC(N)=N)=N.Cl,acid_salt_hydrochloride
+m2_fcf371e8dd5bb186ccbd0507,leyan,1305690,915071-41-9,"N-(3-chloro-4-fluorophenyl)-Imidodicarbonimidic diamide,hydrochloride (1:1)",N-(3-氯-4-氟苯基)-亚氨基二碳酰亚胺二酰胺盐酸盐(1:1),C1=CC(=C(C=C1NC(=N)NC(=N)N)Cl)F.Cl,acid_salt_hydrochloride
+m2_b86fca0e56a7fcdc9ac72f05,leyan,1755174,1030829-65-2,1-(3-cHloro-2-fluorophenyl)biguanide hydrochloride,1-(3-氯-2-氟苯基)双胍盐酸盐,FC1=C(NC(NC(N)=N)=N)C=CC=C1Cl.Cl,acid_salt_hydrochloride
+m2_ffa37d7d9f8cf3b1a0af4aa2,leyan,1585470,175205-04-6,"1-(3,5-Dichlorophenyl)biguanide hydrochloride","1-(3,5-二氯苯基)双胍 盐酸盐",Cl.ClC=1C=C(Cl)C=C(C1)NC(=N)NC(=N)N,acid_salt_hydrochloride

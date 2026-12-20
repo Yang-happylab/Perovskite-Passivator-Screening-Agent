@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "model_ready": true,
+  "phase": "complete",
+  "target": {
+    "name": null,
+    "label": null,
+    "index": 2,
+    "total": 2
+  },
+  "phase_progress": {
+    "completed": 1,
+    "total": 1,
+    "percent": 100.0,
+    "eta_seconds": 0.0
+  },
+  "elapsed_seconds": 329.86790177202784,
+  "detail": "model_manifest.json written; artifact is ready to load",
+  "updated_at_unix": 1797776596.068971
+}

@@ -1,0 +1,63 @@
+{
+  "contract": "target_std_normalized_prediction_diversity_v1",
+  "candidate_rows": 23688,
+  "targets": {
+    "strength": {
+      "selected_candidate_id": "lgbm_ridge_blend_q20_b0",
+      "selected_rank": 0,
+      "candidates": [
+        {
+          "rank": 0,
+          "candidate_id": "lgbm_ridge_blend_q20_b0",
+          "model": "lgbm_ridge_blend",
+          "q": 20,
+          "residual_blend": 0.0,
+          "selection": "outer_no_consensus_r2_spearman_noninferior_spread_aware",
+          "audit": {
+            "target_label": "strength",
+            "n_predictions": 23688,
+            "target_std": 0.14285885524987985,
+            "bin_width": 0.002857177104997597,
+            "distinct_bins": 128,
+            "max_bin_count": 568,
+            "max_bin_share": 0.02397838568051334,
+            "min_required_rows": 200,
+            "min_required_bins": 10,
+            "max_allowed_bin_share": 0.1,
+            "deployable": true,
+            "failure_reasons": []
+          }
+        }
+      ]
+    },
+    "stability": {
+      "selected_candidate_id": "ridge_q18_b0",
+      "selected_rank": 0,
+      "candidates": [
+        {
+          "rank": 0,
+          "candidate_id": "ridge_q18_b0",
+          "model": "ridge",
+          "q": 18,
+          "residual_blend": 0.0,
+          "selection": "outer_no_consensus_r2_spearman_noninferior_spread_aware",
+          "audit": {
+            "target_label": "stability",
+            "n_predictions": 23688,
+            "target_std": 0.06683621661525677,
+            "bin_width": 0.0013367243323051353,
+            "distinct_bins": 287,
+            "max_bin_count": 270,
+            "max_bin_share": 0.011398176291793313,
+            "min_required_rows": 200,
+            "min_required_bins": 10,
+            "max_allowed_bin_share": 0.1,
+            "deployable": true,
+            "failure_reasons": []
+          }
+        }
+      ]
+    }
+  },
+  "status": "passed"
+}

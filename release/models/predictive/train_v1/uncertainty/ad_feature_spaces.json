@@ -1,0 +1,62 @@
+{
+  "strength": {
+    "lgbm_ridge_blend_q20_b0": {
+      "target_name": "Strength",
+      "target_label": "strength",
+      "candidate_id": "lgbm_ridge_blend_q20_b0",
+      "features": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4",
+        "PC5",
+        "PC6",
+        "PC7",
+        "PC8",
+        "PC9",
+        "PC10",
+        "PC11",
+        "PC12",
+        "PC13",
+        "PC14",
+        "PC15",
+        "PC16",
+        "PC17",
+        "PC18",
+        "PC19",
+        "PC20"
+      ],
+      "n_features": 20,
+      "residual_floor_source": "nested_selection_oof_mad"
+    }
+  },
+  "stability": {
+    "ridge_q18_b0": {
+      "target_name": "Stability_AUC",
+      "target_label": "stability",
+      "candidate_id": "ridge_q18_b0",
+      "features": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4",
+        "PC5",
+        "PC6",
+        "PC7",
+        "PC8",
+        "PC9",
+        "PC10",
+        "PC11",
+        "PC12",
+        "PC13",
+        "PC14",
+        "PC15",
+        "PC16",
+        "PC17",
+        "PC18"
+      ],
+      "n_features": 18,
+      "residual_floor_source": "nested_selection_oof_mad"
+    }
+  }
+}

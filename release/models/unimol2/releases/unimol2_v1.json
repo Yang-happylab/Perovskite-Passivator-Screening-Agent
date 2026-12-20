@@ -1,0 +1,25 @@
+{
+  "artifact": {
+    "path": "unimol2_v1/inference_bundle.json",
+    "sha256": "6efd94a5fb07bd80ae310d5f89a774ca95b0c716e382dfe2c2b6d40d0d7dda70"
+  },
+  "base_model": "unimol2_84m",
+  "checks": {
+    "artifact": "pass",
+    "data": "pass",
+    "smoke": "pass"
+  },
+  "contract": "unimol2_xtb50_m2_q3_v1",
+  "created_at": "2026-12-18T13:38:17.835271+00:00",
+  "data": {
+    "count": 50,
+    "sha256": "3a59abe1c08d572b05e04689a62d2702"
+  },
+  "metrics": {
+    "n_targets": 50
+  },
+  "model": "unimol2",
+  "schema": "model_release_v1",
+  "status": "ready",
+  "version": "unimol2_v1"
+}

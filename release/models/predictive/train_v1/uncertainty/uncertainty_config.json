@@ -1,0 +1,7 @@
+{
+  "method": "target_model_sigma_plus_target_oof_floor_plus_target_ad",
+  "ad_k": 5,
+  "ad_threshold_percentile": 95.0,
+  "ad_scope": "one saved PCA space per serialized deployment candidate",
+  "blend_disagreement": "LGBM/Ridge mean disagreement when the fixed blend is selected"
+}

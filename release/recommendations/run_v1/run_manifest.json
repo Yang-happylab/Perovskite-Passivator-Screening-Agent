@@ -1,0 +1,20 @@
+{
+  "schema_version": "recommendation_run_m2_q2_untested_quota_v6",
+  "status": "complete",
+  "completed_at": "2026-12-20T14:31:25.655375+00:00",
+  "identity_version": "m2",
+  "identity_contract": "m2_local_cation_head_resonance_v2",
+  "quantum_signature": "qf_d21c436ec4a8f6e683e656f5",
+  "model_contract": "bo_adaptive_pca_m2_q3_v1",
+  "feature_contract": "nested_kfold_scalar_descriptors_q20_v19",
+  "model_dir": "train_v1",
+  "candidate_rows": 23688,
+  "recommendation_rows": 45,
+  "required_files": [
+    "candidate_predictions_raw.csv",
+    "prediction_diversity_audit.json",
+    "candidate_recommendations.csv",
+    "candidate_recommendation_reserve.csv",
+    "recommendation_selection_summary.json"
+  ]
+}

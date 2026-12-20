@@ -1,0 +1,79 @@
+{
+  "schema": "model_sources_v1",
+  "verified_on": "2026-09-12",
+  "models": {
+    "mollama": {
+      "upstream_repository": "acharkq/MoLlama",
+      "upstream_url": "https://huggingface.co/acharkq/MoLlama",
+      "upstream_revision": "0d2611cf87e9a046d8e97411ea48416270ccd3df",
+      "revision_evidence": "Verified base snapshot and upstream file hashes; original adapter revision is null, not a recorded training-time revision.",
+      "base_files": [
+        {
+          "path": "config.json",
+          "bytes": 770,
+          "sha256": "d5652f17e55efbd1f3aed4dbee2be8de70ab5232d824c6f61d1084a644aa2979"
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 154,
+          "sha256": "daa67f33724122acd47baca38ad77660d370199a0c891c9a51ba8a0fc8e912c2"
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 1939548640,
+          "sha256": "683b7242aa7d655d0e9ccaa7faf80b72c798c8ebe453837c41c0b845073a92d1"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 551,
+          "sha256": "9f279cc626ee468ebb62d9a5914ad7ade5311840b317319dc77cbafe4c42384a"
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 34677,
+          "sha256": "a92fe564eb5cd978afd266720e5d032bd1232b72cb6b06b3ae88474be520c812"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 31671,
+          "sha256": "741524ad23d7df3bfcf0177c99a3e17d20d406c98a6814deba5a6ead49199ad5"
+        }
+      ],
+      "project_version": "mollama_20261218_fixed",
+      "adaptation": "LoRA",
+      "adapter_config": "release/models/mollama/mollama_20261218_fixed/adapter/adapter_config.json",
+      "adapter_sha256": "9af7712a4ed53b09e355cf4d8b2c4271576b9d1e8eea05a9c762c2ab02289cda",
+      "base_weights_included": false,
+      "merged_weights_included": false,
+      "upstream_license": "not_declared",
+      "public_redistribution_status": "not_specified_by_upstream",
+      "intended_use": "Academic research on perovskite passivator screening",
+      "license_scope": "Root PolyForm Noncommercial 1.0.0 does not grant third-party model or tokenizer rights.",
+      "paper": "https://openreview.net/forum?id=p66a00KLWN"
+    },
+    "unimol2": {
+      "upstream_repository": "dptech/Uni-Mol2",
+      "upstream_url": "https://huggingface.co/dptech/Uni-Mol2",
+      "upstream_revision": "bf37d253c0f5ac61f468137eb00059978a104ff0",
+      "revision_evidence": "Download revision with a file hash equal to the training contract; training-time Git revision was not recorded.",
+      "base_size": "84M",
+      "base_files": [
+        {
+          "path": "modelzoo/84M/checkpoint.pt",
+          "bytes": 336632021,
+          "sha256": "5b9241630f1cf0b173fb06d1e76096e5daf5f91c3e51b066ba69524dafe60e35"
+        }
+      ],
+      "project_version": "unimol2_20261218_fixed",
+      "adaptation": "Frozen backbone embeddings with a separately trained 50-target regression head",
+      "embedding_dimension": 768,
+      "n_targets": 50,
+      "backbone_weights_included": false,
+      "head_sha256": "52e5b0a591b1badb2346953f78efed66f978bd89ba3bfd1a1437f7c53f098e39",
+      "runtime_package": "unimol_tools==0.1.6",
+      "upstream_license": "MIT",
+      "license_file": "vendor/UNIMOL_LICENSE.txt",
+      "paper": "https://arxiv.org/abs/2406.14969"
+    }
+  }
+}
